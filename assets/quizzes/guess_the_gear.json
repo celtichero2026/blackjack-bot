@@ -1,0 +1,365 @@
+{
+  "title": "Guess the Gear",
+  "questions": [
+    {
+      "question": "Which of these boots increase movement speed by 30%?",
+      "options": [
+        "Heroic Boots of Speed",
+        "Silver Boots of Speed",
+        "Golden Boots of Speed",
+        "Finely Crafted Boots of Speed"
+      ],
+      "answer": "Heroic Boots of Speed",
+      "explanation": "These heroic enchanted boots allow their wearer to move at speeds 30% faster that normal.",
+      "item_id": 17659
+    },
+    {
+      "question": "Which gloves increase attack speed by 30%?",
+      "options": [
+        "Heroic Gloves of Haste",
+        "Silver Gloves of Haste",
+        "Golden Gloves of Haste",
+        "Finely Crafted Gloves of Haste"
+      ],
+      "answer": "Heroic Gloves of Haste",
+      "explanation": "These heroic gloves increase the speed of your attacks by 30%. Does not stack with other haste effects.",
+      "item_id": 17658
+    },
+    {
+      "question": "Which charm reduces the distance at which enemies detect you by 80%?",
+      "options": [
+        "Golden Camouflage Charm",
+        "Golden Growth Charm",
+        "Golden Shrink Charm",
+        "Godly Sureshot Charm"
+      ],
+      "answer": "Golden Camouflage Charm",
+      "explanation": "This magical golden charm shrouds the wearer in camouflage, reducing the distance at which enemy's can spot them by 80%. Does not stack with other items that reduce aggro range.",
+      "item_id": 17657
+    },
+    {
+      "question": "Which Halloween 2011 broom provides 50% extra movement speed?",
+      "options": [
+        "Broom of Doom",
+        "Broom of Fright",
+        "Broom of Terror",
+        "Broom of Dread"
+      ],
+      "answer": "Broom of Doom",
+      "explanation": "*Halloween 2011* This most powerful magic broom adds 50% movement speed, and huge armour, health and energy boosts. Requires both hands to use.",
+      "item_id": 17542
+    },
+    {
+      "question": "Which Christmas 2011 wand was enchanted by Brigid and attacks with magical snowballs?",
+      "options": [
+        "Yulestave",
+        "Minor Frostiron Wand",
+        "Greater Frostiron Wand",
+        "Godly Frostiron Wand"
+      ],
+      "answer": "Yulestave",
+      "explanation": "*Christmas 2011* This wand has been enchanted by the Celtic goddess Brigid, and allows you to defeat your foes from range in a cascade of magical snowballs.",
+      "item_id": 17603
+    },
+    {
+      "question": "Which ring boosts attack by 15%, attack speed by 30%, and grants a temporary 100 poison damage bonus?",
+      "options": [
+        "Spectral Ring of the Reaper",
+        "Godly Ring of Critical Mastery",
+        "Godly Silverweb Ring of Ice Shards",
+        "Godly Bloodleaf Ring of Shield Wall"
+      ],
+      "answer": "Spectral Ring of the Reaper",
+      "explanation": "*Samhain 2013* Wearing this ring, your total Attack is increased by 15%, attack speed is increased by 30% and you gain the skill Reapers Touch, which adds 100 Poison damage to your attacks for 15 seconds if used. You can only equip one Ring of the Reaper.",
+      "item_id": 50651
+    },
+    {
+      "question": "Which chest armour is imbued with the burning power of the Undead Fire Titan?",
+      "options": [
+        "Darkflame Breastplate",
+        "Spiritshadow Breastplate",
+        "Duskshadow Breastplate",
+        "Radiant Earthstone Breastplate"
+      ],
+      "answer": "Darkflame Breastplate",
+      "explanation": "*Halloween 2011* This breastplate is imbued with the burning power of the Undead Fire Titan, adding extra heat damage to the wearer's attacks.",
+      "item_id": 17523
+    },
+    {
+      "question": "Which dagger once belonged to the first and greatest rogue of the Wardens?",
+      "options": [
+        "Dagger of the Darkest Night",
+        "Dagger of the Winter King",
+        "Dagger of the Icelord",
+        "Master Dagger of the Shadows"
+      ],
+      "answer": "Dagger of the Darkest Night",
+      "explanation": "This mighty dagger once belonged to the first and greatest rogue of the Wardens.",
+      "item_id": 17340
+    },
+    {
+      "question": "Which dagger was enchanted by the Champions of Tir Na Og to deal massive damage to powerful Otherworld creatures?",
+      "options": [
+        "Frozen Meteoric Dagger",
+        "Dagger of the Darkest Night",
+        "Master Dagger of the Grove",
+        "Dagger of the Icelord"
+      ],
+      "answer": "Frozen Meteoric Dagger",
+      "explanation": "Your Meteoric Dagger has been frozen by the Champions of Tir Na Og. The enchantments it now contains give the weapon a chance of dealing massive damage against the most powerful creatures in the Otherworld.",
+      "item_id": 20486
+    },
+    {
+      "question": "Which Samhain 2013 Fellspine increases movement speed by 85%?",
+      "options": [
+        "Grand Samhain Fellspine",
+        "Samhain Fellspine",
+        "Greater Samhain Fellspine",
+        "Broom of Doom"
+      ],
+      "answer": "Grand Samhain Fellspine",
+      "explanation": "*Samhain 2013* This Grand Samhain Fellspine was crafted by a powerful mage using ancient rituals and increases your movement speed by 85%.",
+      "item_id": 50152
+    },
+    {
+      "question": "Which Sunshard item regenerates 45 health and 40 energy per tick and grants a temporary fire damage bonus of 150?",
+      "options": [
+        "Sunshard Pendant of the Untamed Wilds",
+        "Sunshard Pendant of the Silent Forest",
+        "Sunshard Band of the Mountain Peak",
+        "Sunshard Band of the Crystal River"
+      ],
+      "answer": "Sunshard Pendant of the Untamed Wilds",
+      "explanation": "This amulet regenerates 45 health and 40 energy per tick, and grants the skill Sunshard Fury which adds up to 150 fire damage to your attacks for 15 seconds.",
+      "item_id": 51345
+    },
+    {
+      "question": "Which Sunshard bracelet regenerates 20 health and energy per tick and grants 800 attack for 15 seconds?",
+      "options": [
+        "Sunshard Band of the Mountain Peak",
+        "Sunshard Band of the Crystal River",
+        "Sunshard Pendant of the Untamed Wilds",
+        "Sunshard Pendant of the Silent Forest"
+      ],
+      "answer": "Sunshard Band of the Mountain Peak",
+      "explanation": "This bracelet regenerates 20 health and energy per tick, this doesn't stack with other Sunshard bracelets.  Grants the skill Sunshard Supremacy which increases your attack by 800 for 15 seconds. You can only wear one Sunshard Band of the Mountain Peak",
+      "item_id": 51346
+    },
+    {
+      "question": "Which of these Skain necklaces can form a set bonus granting up to 200 poison damage?",
+      "options": [
+        "Skain's Bloodthorn Necklace",
+        "Skain's Bladeleaf Necklace",
+        "Skain's Frostroot Necklace",
+        "Skain's Stormleaf Necklace"
+      ],
+      "answer": "Skain's Bloodthorn Necklace",
+      "explanation": "When equipped with any Garanak or Skain's Bloodthorn Ring and Charm you gain the Grand Bloodthorn Aura set bonus, adding up to 200 poison damage to your attacks.",
+      "item_id": 55525
+    },
+    {
+      "question": "Which Void Skull from Hrungnir reduces the recast time of Nature’s Touch by 30%?",
+      "options": [
+        "Void Skull of Natures Touch",
+        "Void Skull of Grasping Roots",
+        "Void Skull of Spring of Life",
+        "Void Skull of Natures Breath"
+      ],
+      "answer": "Void Skull of Natures Touch",
+      "explanation": "This Void Skull was taken from the remains of Hrungnir, the undead troll king and reduces recast time of Natures Touch by 30%. Uses totem ability.",
+      "item_id": 36129
+    },
+    {
+      "question": "Which Necromancer weapon grants 800 additional armour for 15 seconds?",
+      "options": [
+        "Void Sword of Spectral Armour",
+        "Dark Sword of Spectral Armour",
+        "Shadow Sword of Spectral Armour",
+        "Void Sword of Necral Shield"
+      ],
+      "answer": "Void Sword of Spectral Armour",
+      "explanation": "This sword was taken from Efnisien the Necromancer. It can unleash Spectral Armour, which boosts the user's armour by 800 for 15 seconds.",
+      "item_id": 50416
+    },
+    {
+      "question": "Which Necromancer weapon grants 2,000 additional attack for 15 seconds?",
+      "options": [
+        "Void Dagger of Surgical Precision",
+        "Dark Dagger of Surgical Precision",
+        "Shadow Dagger of Surgical Precision",
+        "Void Dagger of Fatal Wound"
+      ],
+      "answer": "Void Dagger of Surgical Precision",
+      "explanation": "This dagger was taken from Efnisien the Necromancer. It can unleash Surgical Precision, which boosts the user's attack by 2000 for 15 seconds.",
+      "item_id": 50419
+    },
+    {
+      "question": "Which Necromancer weapon grants an extra 600 heat damage for 15 seconds?",
+      "options": [
+        "Void Bow of Blood Rage",
+        "Dark Bow of Blood Rage",
+        "Shadow Bow of Blood Rage",
+        "Void Bow of Agonising Strike"
+      ],
+      "answer": "Void Bow of Blood Rage",
+      "explanation": "This bow was taken from Efnisien the Necromancer. It can unleash Blood Rage, which grants the user an additional 600 heat damage to their attacks for the next 15 seconds.",
+      "item_id": 50423
+    },
+    {
+      "question": "Which of these Godly Silverweb rings increases Ice Shards damage by up to 900?",
+      "options": [
+        "Godly Silverweb Ring of Ice Shards",
+        "Godly Silverweb Ring of Fire Bolt",
+        "Godly Silverweb Ring of Lightning Strike",
+        "Godly Silverweb Ring of Natures Touch"
+      ],
+      "answer": "Godly Silverweb Ring of Ice Shards",
+      "explanation": "This ring is made from numerous strands of silvery thread, wound tightly together. It Increases the damage of your Ice Shards skill by up to 900.",
+      "item_id": 52325
+    },
+    {
+      "question": "Which of these scythes can unleash up to 5,000 magic damage?",
+      "options": [
+        "Godly Reaper",
+        "Royal Reaper",
+        "Imperial Reaper",
+        "Majestic Reaper"
+      ],
+      "answer": "Godly Reaper",
+      "explanation": "This scythe is designed to reap your enemies with its powerful strokes. It has a chance to unleash dark energy stored within, dealing up to 5000 magic damage to your target.",
+      "item_id": 50585
+    },
+    {
+      "question": "Which of these rings was blessed by Camulus and boosts Critical Strike AND Critical Skills chance?",
+      "options": [
+        "Godly Ring of Critical Mastery",
+        "Spectral Ring of the Reaper",
+        "Godly Silverweb Ring of Ice Shards",
+        "Godly Bloodleaf Ring of Shield Wall"
+      ],
+      "answer": "Godly Ring of Critical Mastery",
+      "explanation": "Embued with the blessing of Camulus the God of combat, it boosts the wearers Critical Strike and Critical Skills chance.",
+      "item_id": 64244
+    },
+    {
+      "question": "Which item from a fabled hunter increases Nature’s Breath healing by 330?",
+      "options": [
+        "Godly Agrestal Augury",
+        "Godly Agrestal Carcanet",
+        "Godly Guardians Talisman",
+        "Godly Scoundrels Amulet"
+      ],
+      "answer": "Godly Agrestal Augury",
+      "explanation": "This Godly Agrestal Augury was once the property of a fabled hunter and grants great power to its user. This Augury increases the healing of Nature's Breath by 330.",
+      "item_id": 58392
+    },
+    {
+      "question": "Which item from a fabled hunter increases Assassinate damage by 2,160?",
+      "options": [
+        "Godly Scoundrels Amulet",
+        "Godly Guardians Talisman",
+        "Godly Sureshot Charm",
+        "Godly Scoundrels Pendant"
+      ],
+      "answer": "Godly Scoundrels Amulet",
+      "explanation": "This Godly Scoundrels Amulet was once the property of a fabled hunter and grants great power to its user. This Amulet grants an additional 2160 damage to Assassinate.",
+      "item_id": 58352
+    },
+    {
+      "question": "Which runestone increases Ice Blast damage by 1,140?",
+      "options": [
+        "Godly HoarFrost Runestone",
+        "Godly Hellfire Runestone",
+        "Royal HoarFrost Runestone",
+        "Imperial HoarFrost Runestone"
+      ],
+      "answer": "Godly HoarFrost Runestone",
+      "explanation": "This Godly HoarFrost Runestone was once the property of a fabled hunter and grants great power to its user. This Runestone grants an additional 1140 damage to Ice Blast.",
+      "item_id": 58382
+    },
+    {
+      "question": "Which Bloodthorn charm increases Shadowstrike damage by up to 1,000?",
+      "options": [
+        "Godly Bloodleaf Charm of Subtlety",
+        "Godly Bloodleaf Charm of Shielding",
+        "Godly Bloodleaf Charm of Precision",
+        "Godly Bloodleaf Charm of Invocation"
+      ],
+      "answer": "Godly Bloodleaf Charm of Subtlety",
+      "explanation": "A charm crafted from the corrupted petals of Bloodthorn the Ravenous, the most powerful and hated of Crom's creations. It increases the damage from your Shadowstrike skill by up to 1000.",
+      "item_id": 63252
+    },
+    {
+      "question": "Which Bloodfang helm increases Ice Shards damage by up to 2,000 and preserves Dragonlord Aura or Doch Gul set bonus?",
+      "options": [
+        "Godly Bloodfang Helm of Bombardment",
+        "Godly Bloodfang Helm of Mysticism",
+        "Godly Bloodfang Helm of Conflagration",
+        "Godly Bloodfang Helm of Prosperity"
+      ],
+      "answer": "Godly Bloodfang Helm of Bombardment",
+      "explanation": "This helm is crafted from the remains of Bloodthorn the Ravenous, one of Crom's most powerful creations. It increases the damage from your Ice Shards skill by up to 2000 and wearing this item will not cancel your Dragonlord Aura or Doch Gul set bonus.",
+      "item_id": 63574
+    },
+    {
+      "question": "Which Bloodleaf ring reduces Shield Wall recast time by 40%?",
+      "options": [
+        "Godly Bloodleaf Ring of Shield Wall",
+        "Godly Bloodleaf Ring of Sanctuary",
+        "Godly Bloodleaf Ring of Ice Shards",
+        "Godly Bloodleaf Ring of Ice Blast"
+      ],
+      "answer": "Godly Bloodleaf Ring of Shield Wall",
+      "explanation": "This ring was created from the tendrals of Bloodthorn the Ravenous, allowing you to strike back at the evil corruption of Crom and reduces the recast time of Shield Wall by 40%. This ring is unique and cannot be equipped with others of the same type.",
+      "item_id": 64487
+    },
+    {
+      "question": "Which bracelet from Dhiothu increases aggro generated by Taunt by 3,000?",
+      "options": [
+        "Godly Spectral Bracelet of Taunt",
+        "Godly Spectral Bracelet of Rupture",
+        "Godly Spectral Bracelet of Rend",
+        "Godly Spectral Bracelet of Shadowstrike"
+      ],
+      "answer": "Godly Spectral Bracelet of Taunt",
+      "explanation": "A once ordinary bracelet, after centuries in Dhiothu's hoard has absorbed her magical essence. It cannot be worn with other bracelets of the same type. It increases the aggro gained from your Taunt skill by 3000.",
+      "item_id": 65635
+    },
+    {
+      "question": "Which bracelet from Dhiothu reduces Firestorm recast time by 35%?",
+      "options": [
+        "Godly Aberrant Bracelet of Firestorm",
+        "Godly Aberrant Bracelet of Ice Blast",
+        "Godly Spectral Bracelet of Fire Bolt",
+        "Godly Spectral Bracelet of Ice Shards"
+      ],
+      "answer": "Godly Aberrant Bracelet of Firestorm",
+      "explanation": "A once ordinary bracelet, after centuries in Dhiothu's hoard has absorbed her magical essence. It cannot be worn with other bracelets of the same type. It decreases the recast time of your Firestorm skill by 35%.",
+      "item_id": 65690
+    },
+    {
+      "question": "Which Voidsworn weapon deals up to 10,000 cold damage and reduces skill evasion?",
+      "options": [
+        "Voidsworn Axe of Winter",
+        "Voidsworn Axe of Ashes",
+        "Voidsworn Axe of Earth",
+        "Voidsworn Grimoire of Winter"
+      ],
+      "answer": "Voidsworn Axe of Winter",
+      "explanation": "An ancient arcane axe hoarded by the great dragon Dhiothu. Grants the skill Glacial Destruction which strikes your target with up to 10000 cold damage, and reduces their skill evasion.",
+      "item_id": 65749
+    },
+    {
+      "question": "Which Voidsworn weapon deals up to 10,000 magic damage and reduces magic resistance?",
+      "options": [
+        "Voidsworn Grimoire of Earth",
+        "Voidsworn Grimoire of Ashes",
+        "Voidsworn Grimoire of Winter",
+        "Voidsworn Axe of Earth"
+      ],
+      "answer": "Voidsworn Grimoire of Earth",
+      "explanation": "An ancient arcane grimoire hoarded by the great dragon Dhiothu. Grants the skill Arcane Lure which barrages your target with up to 10000 magic damage, and reduces their magic resistance.",
+      "item_id": 65527
+    }
+  ]
+}
