@@ -1,0 +1,365 @@
+{
+  "title": "Guess the Gear – Round 2",
+  "questions": [
+    {
+      "question": "How much additional Nature's Touch healing does the Godly Silverweb Ring of Natures Touch provide?",
+      "options": [
+        "360",
+        "450",
+        "540",
+        "270"
+      ],
+      "answer": "360",
+      "explanation": "This ring is made from numerous strands of silvery thread, wound tightly together. It Increases the healing from your Natures Touch skill by up to 360.",
+      "item_id": 52327
+    },
+    {
+      "question": "Which bracelet from Dhiothu increases Sharp Shot damage by 1,500?",
+      "options": [
+        "Imperial Spectral Bracelet of Sharp Shot",
+        "Godly Spectral Bracelet of Sharp Shot",
+        "Royal Spectral Bracelet of Sharp Shot",
+        "Flidais' Bracelet of Sharp Shot"
+      ],
+      "answer": "Flidais' Bracelet of Sharp Shot",
+      "explanation": "A once ordinary bracelet, after centuries in Dhiothu's hoard has absorbed her magical essence. It cannot be worn with other bracelets of the same type. It increases the damage of your Sharp Shot skill by 1500. Imbued with Flidais' precision.",
+      "item_id": 65666
+    },
+    {
+      "question": "How much additional Light Heal healing does the Godly Aetheric Ring of Light Heal provide?",
+      "options": [
+        "405",
+        "540",
+        "270",
+        "180"
+      ],
+      "answer": "270",
+      "explanation": "A ring created by Gelebron from the crystallized sap of Dradriel. It increases the healing from your Light Heal skill by up to 270.",
+      "item_id": 56238
+    },
+    {
+      "question": "Which item regenerates both health and energy by 10 per tick and stacks with other regen items?",
+      "options": [
+        "Mighty Crown Shield of Energy",
+        "Mighty Crown Shield of Spirits",
+        "Mighty Crown Shield of Health",
+        "Crown Shield of Spirits"
+      ],
+      "answer": "Mighty Crown Shield of Spirits",
+      "explanation": "This majestic crown shield regenerates both the wearer's health and energy by ten points per tick, even in combat, and stacks with other regen items.",
+      "item_id": 17709
+    },
+    {
+      "question": "Which totem from Gelebron increases Storm Touch damage by up to 2,813 and grants Aetheric Renewal?",
+      "options": [
+        "Void Totem of Aetheric Touch",
+        "Void Totem of Celestial Touch",
+        "Void Totem of Aetheric Breath",
+        "Void Totem of Celestial Strike"
+      ],
+      "answer": "Void Totem of Celestial Touch",
+      "explanation": "Gelebron's legendary sceptre took this form after his defeat, to seek a new owner. Increases your Storm Touch damage by up to 2813. Grants the skill Aetheric Renewal which heals an ally for 3000 health.",
+      "item_id": 56395
+    },
+    {
+      "question": "How much additional Longshot damage does the Godly Silverweb Ring of Longshot provide?",
+      "options": [
+        "750",
+        "1,000",
+        "900",
+        "855"
+      ],
+      "answer": "855",
+      "explanation": "This ring is made from numerous strands of silvery thread, wound tightly together. It Increases the damage of your Longshot skill by up to 855.",
+      "item_id": 52330
+    },
+    {
+      "question": "Which golden trident was made from the bones of a legendary sea serpent?",
+      "options": [
+        "Golden Trident of Magic",
+        "Golden Trident of Fire",
+        "Golden Trident of Ice",
+        "Golden Blade of Fire"
+      ],
+      "answer": "Golden Trident of Ice",
+      "explanation": "This trident was made from the bones of a legendary sea serpent. It boosts your strength and dexterity, and restores your health and energy by 15 per tick.",
+      "item_id": 20853
+    },
+    {
+      "question": "Which quiver contains arrows tipped with a yellow gem crackling with magic?",
+      "options": [
+        "Golden Quiver of Magic",
+        "Golden Quiver of Ice",
+        "Golden Quiver of Fire",
+        "Golden Quiver of Rejuvenation"
+      ],
+      "answer": "Golden Quiver of Magic",
+      "explanation": "This quiver contains endless arrows, each tipped with a yellow gem that crackles with powerful magic. It boosts your dexterity and restores your health and energy by 15 per tick.",
+      "item_id": 20865
+    },
+    {
+      "question": "Which shield depicts scenes from the legends of the knights of Camelot?",
+      "options": [
+        "Silver Shield of Valour",
+        "Golden Shield of Valour",
+        "Shield of Crowns",
+        "Mighty Crown Shield of Spirits"
+      ],
+      "answer": "Golden Shield of Valour",
+      "explanation": "This majestic shield is laced with golden motifs depicting scenes from the legends of the knights of Camelot.",
+      "item_id": 17259
+    },
+    {
+      "question": "Which Bloodleaf ring from Bloodthorn reduces Ice Blast recast time by 30%?",
+      "options": [
+        "Royal Bloodleaf Ring of Ice Blast",
+        "Godly Bloodleaf Ring of Ice Blast",
+        "Imperial Bloodleaf Ring of Ice Shards",
+        "Imperial Bloodleaf Ring of Ice Blast"
+      ],
+      "answer": "Imperial Bloodleaf Ring of Ice Blast",
+      "explanation": "This ring was created from the tendrals of Bloodthorn the Ravenous, allowing you to strike back at the evil corruption of Crom and reduces the recast time of Ice Blast by 30%. This ring is unique and cannot be equipped with others of the same type.",
+      "item_id": 64561
+    },
+    {
+      "question": "Which bracelet from Dhiothu reduces Sneaky Attack recast time by 40%?",
+      "options": [
+        "Imperial Aberrant Bracelet of Longshot",
+        "Godly Aberrant Bracelet of Sneaky Attack",
+        "Godly Aberrant Bracelet of Natures Breath",
+        "Arawn's Aberrant Bracelet of Sneaky Attack"
+      ],
+      "answer": "Arawn's Aberrant Bracelet of Sneaky Attack",
+      "explanation": "A once ordinary bracelet, after centuries in Dhiothu's hoard has absorbed her magical essence. It cannot be worn with other bracelets of the same type. It decreases the recast time of your Sneaky Attack skill by 40%. Imbued with Arawn's power.",
+      "item_id": 65661
+    },
+    {
+      "question": "Which gloves add TWO levels to Shroud of Spirits, the skill that damages attacking monsters with cold?",
+      "options": [
+        "Spiritshadow Gauntlets",
+        "Moonshadow Gloves",
+        "Darkshadow Gloves",
+        "Duskshadow Gloves"
+      ],
+      "answer": "Darkshadow Gloves",
+      "explanation": "Wearing this armour grants the Shroud of Spirits skill which deals cold damage to monsters that attack the wearer, each piece of armour worn adds 2 levels to the skill.",
+      "item_id": 21923
+    },
+    {
+      "question": "Which Dhiothu totem grants Mystic Renewal and reduces Nature's Touch recast time by 35%?",
+      "options": [
+        "Void Totem of Aetheric Touch",
+        "Voidsworn Totem of Winter",
+        "Voidsworn Totem of Ashes",
+        "Voidsworn Totem of Earth"
+      ],
+      "answer": "Voidsworn Totem of Winter",
+      "explanation": "An arcane totem hoarded by the dragon Dhiothu. Grants the skill Mystic Renewal which heals an ally for 5500 health and boost their magic resistance. It decreases the recast time of Nature's Touch by 35% and increases the healing of Natures Breath by 540.",
+      "item_id": 65523
+    },
+    {
+      "question": "Which Voidsworn wand reduces Fire Bolt recast by 35% and increases Firestorm damage by up to 1,350?",
+      "options": [
+        "Voidsworn Wand of Winter",
+        "Void Wand of Solar Storm",
+        "Voidsworn Wand of Ashes",
+        "Voidsworn Wand of Earth"
+      ],
+      "answer": "Voidsworn Wand of Ashes",
+      "explanation": "An ancient wand hoarded by the dragon Dhiothu. Grants Blazing Destruction which strikes your target up to 10000 heat damage and reduces their skill evasion. It decreases the recast time of Fire Bolt by 35% and increases the damage Firestorm by up to 1350.",
+      "item_id": 65519
+    },
+    {
+      "question": "Which bracelet is imbued with divine fury and reduces Storm Touch recast time by 40%?",
+      "options": [
+        "Godly Aberrant Bracelet of Natures Breath",
+        "Ambisagrus' Bracelet of Storm Touch",
+        "Arawn's Aberrant Bracelet of Sneaky Attack",
+        "Godly Aberrant Bracelet of Storm Touch"
+      ],
+      "answer": "Ambisagrus' Bracelet of Storm Touch",
+      "explanation": "A once ordinary bracelet, after centuries in Dhiothu's hoard has absorbed her magical essence. It cannot be worn with other bracelets of the same type. It decreases the recast time of your Storm Touch skill by 40%. Imbued with Ambisagrus' Fury.",
+      "item_id": 65721
+    },
+    {
+      "question": "The Golden Growth Charm increases your character to what percentage of normal size?",
+      "options": [
+        "145%",
+        "200%",
+        "150%",
+        "180%"
+      ],
+      "answer": "180%",
+      "explanation": "This magical growth charm increases the size of the wearer to 180% of normal.",
+      "item_id": 17655
+    },
+    {
+      "question": "Which mount grants Air Shield, absorbing up to 400 damage for 15 seconds?",
+      "options": [
+        "Exalted Warthog Staff",
+        "Exalted Eagle Glider",
+        "Exalted Karpati Nightflyer",
+        "Exalted Polar Wings"
+      ],
+      "answer": "Exalted Polar Wings",
+      "explanation": "*Yule 2014* These Polar Wings increase your movement speed by 80%, health and energy regen by 70 and can unleash Arctic Gale dealing up to 1000 cold damage. Grant Air Shield which protects you from up to 400 damage for 15 seconds. Use Novelty Ability.",
+      "item_id": 53403
+    },
+    {
+      "question": "Which skull from Hrungnir reduces the recast time of Freeze by 25%?",
+      "options": [
+        "Shadow Skull of Firestorm",
+        "Void Skull of Freeze",
+        "Shadow Skull of Freeze",
+        "Shadow Skull of Sacrifice"
+      ],
+      "answer": "Shadow Skull of Freeze",
+      "explanation": "This Shadow Skull was taken from the remains of Hrungnir, the undead troll king and reduces recast time of Freeze by 25%. Uses wand ability.",
+      "item_id": 36126
+    },
+    {
+      "question": "Which amulet regenerates BOTH health and energy by 20 points per tick, even in combat?",
+      "options": [
+        "Heroic Amulet of Rejuvenation",
+        "Heroic Amulet of Energisation",
+        "Bronze Amulet of Rejuvenation",
+        "Heroic Amulet of Regeneration"
+      ],
+      "answer": "Heroic Amulet of Rejuvenation",
+      "explanation": "This dazzling amulet regenerates both the wearer's health and energy by twenty points per tick, even in combat.",
+      "item_id": 17016
+    },
+    {
+      "question": "Which offhand weapon is said to have belonged to a champion gladiator from a faraway land?",
+      "options": [
+        "Golden Blade of Fire",
+        "Golden Blade of Ice",
+        "Golden Blade of Battle",
+        "Golden Blade of Magic"
+      ],
+      "answer": "Golden Blade of Battle",
+      "explanation": "This weapon is wielded in the off hand, and is said to have once belonged to a champion gladiator from a far away land.",
+      "item_id": 17120
+    },
+    {
+      "question": "Which mount was crafted by the Sages of Brath and grants Ethereal Mist?",
+      "options": [
+        "Legendary Spirit Glider",
+        "Exalted Eagle Glider",
+        "Exalted Spirit Glider",
+        "Exalted Warthog Staff"
+      ],
+      "answer": "Exalted Spirit Glider",
+      "explanation": "A masterwork crafted by the Sages of Brath. Boosts move speed by 80% and health and energy regen by 70 per tick. Grants Ethereal Mist. Can unleash Aeons Wrath adding 100 heat damage for 15 seconds. Uses Novelty Ability.",
+      "item_id": 55442
+    },
+    {
+      "question": "Which mount grants Cloak of the Hunter, dealing up to 200 damage for 15 seconds?",
+      "options": [
+        "Exalted Warthog Staff",
+        "Exalted Spirit Glider",
+        "Exalted Eagle Glider",
+        "Exalted Karpati Nightflyer"
+      ],
+      "answer": "Exalted Eagle Glider",
+      "explanation": "*Ostara 2015* This Eagle Glider increases your movement speed by 80%, health and energy regen by 70 and can unleash Eagle Screech dealing up to 1000 fire damage. Grants Cloak of the Hunter which deals up to 200 damage for 15 seconds. Use Novelty Ability.",
+      "item_id": 54501
+    },
+    {
+      "question": "Which Royal Necral Band from Efnisien reduces the recast time of Life Steal?",
+      "options": [
+        "Royal Necral Band of Life Steal",
+        "Royal Necral Band of Riposte",
+        "Royal Necral Band of Sneaky Attack",
+        "Royal Necral Band of Assassinate"
+      ],
+      "answer": "Royal Necral Band of Life Steal",
+      "explanation": "This necral band, from the hoard of the evil necromancer Efnisien, decreases the recast time of your Life Steal skill by 20%. Does not stack with other items that reduce the recast of this skill.",
+      "item_id": 50320
+    },
+    {
+      "question": "Which mount grants Sonic Screech, stopping opponents for 10 seconds?",
+      "options": [
+        "Exalted Polar Wings",
+        "Exalted Spirit Glider",
+        "Exalted Karpati Nightflyer",
+        "Legendary Eagle Glider"
+      ],
+      "answer": "Exalted Karpati Nightflyer",
+      "explanation": "*Samhain 2014* This Nightflyer increases your movement speed by 80%, energy regen by 85 and its Draining Bite does damage over time dealing 500 magic damage per tick. Grants Sonic Screech which halts your opponents for 10 seconds. Uses Novelty Ability.",
+      "item_id": 52249
+    },
+    {
+      "question": "Which wand from Gelebron increases Firestorm damage by up to 1,688 and grants Aetheric Blast?",
+      "options": [
+        "Void Wand of Solar Bolt",
+        "Void Wand of Lunar Shards",
+        "Void Wand of Lunar Blast",
+        "Void Wand of Solar Storm"
+      ],
+      "answer": "Void Wand of Solar Storm",
+      "explanation": "Gelebron's legendary sceptre took this form after his defeat, to seek a new owner. Increases your Firestorm damage by up to 1688. Grants the skill Aetheric Blast which strikes your target for up to 8000 magic damage.",
+      "item_id": 56391
+    },
+    {
+      "question": "Which broom launches a piercing bolt of magic, provides 75% movement speed and 50% camouflage?",
+      "options": [
+        "Divine Broom of Embers",
+        "Divine Broom of Witchcraft",
+        "Divine Broom of Winter",
+        "Majestic Broom of Witchcraft"
+      ],
+      "answer": "Divine Broom of Witchcraft",
+      "explanation": "This broom sparkles with magical energy will improve your movement speed by 75% and can launch a piercing bolt of magic. Uses Novelty ability. While equipped you gain 40 health and energy regeneration and 50% camouflage.",
+      "item_id": 22117
+    },
+    {
+      "question": "How much cold damage does Glacial Fury add to your attacks with the Voidsworn Knuckleblade of Winter?",
+      "options": [
+        "1,500",
+        "500",
+        "1,000",
+        "750"
+      ],
+      "answer": "750",
+      "explanation": "An ancient arcane knuckleblade hoarded by the great dragon Dhiothu. Grants the skill Glacial Fury which imbues your attacks with 750 cold damage for 20 seconds.",
+      "item_id": 65514
+    },
+    {
+      "question": "Which golden blade boosts strength and provides resistance to cold-based attacks?",
+      "options": [
+        "Golden Blade of Battle",
+        "Golden Blade of Ice",
+        "Golden Blade of Magic",
+        "Golden Blade of Fire"
+      ],
+      "answer": "Golden Blade of Fire",
+      "explanation": "This blade has been forged in magical fire. The blazing flames that lick its surface confer massive heat damage, boosts strength and grant resistance to cold-based attacks.",
+      "item_id": 20820
+    },
+    {
+      "question": "Which bracelet from Dhiothu increases Nature's Touch healing by 800?",
+      "options": [
+        "Grannus' Bracelet of Natures Touch",
+        "Imperial Spectral Bracelet of Natures Touch",
+        "Royal Spectral Bracelet of Natures Touch",
+        "Godly Spectral Bracelet of Natures Touch"
+      ],
+      "answer": "Grannus' Bracelet of Natures Touch",
+      "explanation": "A once ordinary bracelet, after centuries in Dhiothu's hoard has absorbed her magical essence. It cannot be worn with other bracelets of the same type. It increases the healing of your Nature's Touch skill by 800. Imbued with Grannus' grace.",
+      "item_id": 65726
+    },
+    {
+      "question": "How much additional Storm Touch damage does the Godly Aetheric Ring of Storm Touch provide?",
+      "options": [
+        "2,250",
+        "1,350",
+        "1,485",
+        "1,688"
+      ],
+      "answer": "1,688",
+      "explanation": "A ring created by Gelebron from the crystallized sap of Dradriel. It increases the damage from your Storm Touch skill by up to 1688.",
+      "item_id": 56240
+    }
+  ]
+}
